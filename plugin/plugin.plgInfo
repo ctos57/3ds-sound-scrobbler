@@ -1,0 +1,15 @@
+Author: ctos57
+Version:
+    Major: 0
+    Minor: 4
+    Revision: 0
+Targets:
+    - 0x00022500
+Title: 3DS Sound Scrobbler
+Summary: ListenBrainz and sleep timer for Nintendo 3DS Sound
+Description: Sends what you play in Nintendo 3DS Sound to ListenBrainz. SELECT opens a sleep timer.
+Compatibility: Any
+MemorySize: 2MiB
+EventsSelfManaged: true
+SwapNotNeeded: true
+UsePrivateMemory: true
